@@ -11,3 +11,9 @@ Welcome to the Leetcode wiki!
 27 June, 2015 Assignment
 
 1. Balanced Binary Tree
+
+
+28 June, 2015 Assignment
+
+1. Count Complete Tree Nodes
+2. Minimum Depth of Binary Tree
