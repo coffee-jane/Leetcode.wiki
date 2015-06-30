@@ -17,3 +17,9 @@ Welcome to the Leetcode wiki!
 
 1. Count Complete Tree Nodes
 2. Minimum Depth of Binary Tree
+
+30 June, 2015 Assignment
+
+1. Maximum Depth of Binary Tree 
+2. Binary Tree Level Order Traversal 
+3. Binary Tree Level Order Traversal II
