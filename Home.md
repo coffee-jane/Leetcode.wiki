@@ -32,5 +32,5 @@
 # Activities
 ## Shenzhen
 
-1. http://www.szhuodong.com/html/2015/ditie_0702/13721.html
+1. http://www.szhuodong.com/html/2015/ditie_0702/13721.html （05 July, 2015）
 
