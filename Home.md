@@ -7,28 +7,28 @@
 3. Binary Tree Inorder Traversal
 4. Binary Search Tree Iterator
 
-27 June, 2015 Assignment
+<b>27 June, 2015 Assignment<b/>
 
 1. Balanced Binary Tree
 
 
-29 June, 2015 Assignment
+<b>29 June, 2015 Assignment<b/>
 
 1. Count Complete Tree Nodes
 2. Minimum Depth of Binary Tree
 
-30 June, 2015 Assignment
+<b>30 June, 2015 Assignment<b/>
 
 1. Maximum Depth of Binary Tree 
 2. Binary Tree Level Order Traversal 
 3. Binary Tree Level Order Traversal II
 
-03 July, 2015 Assignment
+<b>03 July, 2015 Assignment<b/>
 
 1. Merge Two Sorted Lists
 2. Reverse Linked List
 
-06 July, 2015 Assignment
+<b>06 July, 2015 Assignment<b/>
 
 1. Sort List
 2. Linked List Cycle
